@@ -6,7 +6,7 @@ fastapi>=0.104.0
 uvicorn[standard]>=0.24.0
 
 # HTTP请求
-requests>=2.31.0
+requests>=2.33.0
 
 # 数值计算
 numpy>=1.24.0
@@ -24,4 +24,4 @@ pydantic>=2.5.0
 python-json-logger>=2.0.0
 
 # CORS支持
-python-multipart>=0.0.6 
+python-multipart>=0.0.31 
